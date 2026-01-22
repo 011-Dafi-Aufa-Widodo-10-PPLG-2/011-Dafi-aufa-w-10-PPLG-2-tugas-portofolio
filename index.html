@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="assets/font-awesome/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <title>Web-profil</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="navkiri">Portofolio</div>
+        <div class="navkanan">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Project</a>
+            <a href="#">Contact</a>
+        </div>
+    </header>
+    <section class="hero">
+        <div>
+            <img src="img/WhatsApp Image 2026-01-11 at 14.16.29.jpeg" alt="poto" width="400px">
+        </div>
+        <h1>Dafi Aufa.W</h1>
+        <p>Gak tau gak peduli</p>
+    </section>
+    <section class="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p class="about-left">Hello! My full name is Dafi Aufa.W, but you can simply call me Dafi. At 16 years old, I am deeply passionate about the world of web design. For me, web design is more than just arranging images and text; it is a way to tell a story and provide visual solutions for users. Despite my young age, I am fully committed to refining my technical skills and aesthetic sense to create modern, responsive, and user-friendly websites that offer a seamless experience for every visitor.</p>
+            <p class="about-right">When I m not in front of my screen exploring design software, I stay active through my love for sports. I believe that physical health is closely linked to creativity; by staying active, I keep my mind fresh and ready to generate out-of-the-box design ideas. The combination of discipline from sports and precision in web design makes me a productive individual who is always ready to take on new challenges, whether in freelance projects or creative collaborations.</p>
+        </div>
+    </section>
+    <section class="portfolio">
+        <h2>Project</h2>
+        <div class="portfolio-container">
+            <div class="card">
+                <img src="img/project1.jpg" alt="Proyek 1(belum ada)">
+                <h3>Proyek 1(belum ada)</h3>
+
+                <!-- Deskripsi projek -->
+                <p></p>
+            </div>
+            <div class="card">
+                <img src="img/project2.jpg" alt="Proyek 2(belum ada)">
+                <h3>Proyek 2(belum ada)</h3>
+
+                <!-- Deskripsi projek -->
+                <p></p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <h3>Follow Me</h3>
+        <div class="social-media">
+            <a href="https://www.instagram.com/fizzl_220809/" class="social-icon"><img src="img/instagram.png" alt="" width="30px"></a>
+            <a href="https://x.com/FizzLa82696" class="social-icon"><img src="img/twitter.png" alt="" width="30px"></a>
+            <a href="https://github.com/011-Dafi-Aufa-Widodo-10-PPLG-2" class="social-icon"><img src="img/github.png" alt="" width="30px"></a>
+        </div>
+        <p>&copy; Dafi Aufa.W. All rights reserved.</p>
+    </footer>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.utils.toArray('.hero, .about, .portfolio, .footer').forEach(section => {
+            ScrollTrigger.create({
+                trigger: section,
+                start: "top 80%",
+                end: "bottom 20%",
+                onEnter: () => {
+                    gsap.fromTo(section, {
+                        y: -100,
+                        opacity: 0
+                    }, {
+                        y: 0,
+                        opacity: 1,
+                        duration: 1,
+                        ease: "power2.out"
+                    });
+                },
+                onLeave: () => {
+                    gsap.to(section, {
+                        y: 100,
+                        opacity: 0,
+                        duration: 1,
+                        ease: "power2.out"
+                    });
+                },
+                onEnterBack: () => {
+                    gsap.fromTo(section, {
+                        y: -100,
+                        opacity: 0
+                    }, {
+                        y: 0,
+                        opacity: 1,
+                        duration: 1,
+                        ease: "power2.out"
+                    });
+                },
+                onLeaveBack: () => {
+                    gsap.to(section, {
+                        y: 100,
+                        opacity: 0,
+                        duration: 1,
+                        ease: "power2.out"
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
