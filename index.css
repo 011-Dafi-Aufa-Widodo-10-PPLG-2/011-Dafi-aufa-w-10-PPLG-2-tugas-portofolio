@@ -13,8 +13,8 @@ body {
     position: fixed;
     top: 0;
     width: 97%;
-    background-color: rgb(from color r g b);
-    box-shadow: 0 2px 5px  hwb(0 0% 100%);
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -54,7 +54,7 @@ body {
     justify-content: center;
     height: 100vh;
     text-align: center;
-    background: linear-gradient(135deg, #ff00ff 0%, #ffffff 80%);
+    background: linear-gradient(135deg,  #007bff 0%, #F5FCFF 80%);
     color: white;
     padding: 2rem;
 }
@@ -71,7 +71,7 @@ body {
 }
 
 .hero p {
-    font-size: 1.5rem;
+    font-size: 2rem;
     margin-bottom: 0;
 }
 
